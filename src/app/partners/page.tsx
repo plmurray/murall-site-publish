@@ -145,7 +145,7 @@ export default function PartnersPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
             {[
-              { val: "25+", label: "Partner brands" },
+              { val: "30+", label: "Partner brands" },
               { val: "Up to 10%", label: "Commission rate" },
               { val: "$280", label: "Avg. order value" },
               { val: "50+", label: "Countries shipped" },
