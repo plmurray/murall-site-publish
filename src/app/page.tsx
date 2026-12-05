@@ -28,7 +28,7 @@ const HERO_SLIDES = [
 
 const TRUST_ITEMS = [
   "Free shipping over $120",
-  "17 curated brands",
+  "33 curated brands",
   "Sample packs from $12",
   "Expert install guides",
   "Peel & Stick options",
@@ -116,7 +116,7 @@ function Hero({ onSampleOpen }: { onSampleOpen: () => void }) {
           className="text-base sm:text-lg text-white/75 max-w-md mb-10 leading-relaxed"
           style={{ fontFamily: "Inter, sans-serif" }}
         >
-          The world&apos;s most beautiful wallpaper, curated from 12 leading global brands. Botanical, geometric, murals, peel &amp; stick, luxury — delivered to 50+ countries.
+          The world&apos;s most beautiful wallpaper, curated from 33 leading global brands. Botanical, geometric, murals, peel &amp; stick, luxury — delivered to 50+ countries.
         </motion.p>
 
         <motion.div
@@ -168,7 +168,7 @@ function Hero({ onSampleOpen }: { onSampleOpen: () => void }) {
 
 const WHY_ITEMS = [
   {
-    title: "17 curated brands",
+    title: "33 curated brands",
     body: "We hand-select every brand — from indie studios to iconic houses. No mass-market filler, ever.",
   },
   {

@@ -9,7 +9,7 @@ import SampleRequestModal from "@/app/components/SampleRequestModal";
 const VALUES = [
   {
     title: "Curation over volume",
-    body: "We carry 12 brands, not 120. Every label we stock has been evaluated for design integrity, material quality, and ethical production. If it doesn't earn its place, it doesn't make the cut.",
+    body: "We carry 33 brands, not 300. Every label we stock has been evaluated for design integrity, material quality, and ethical production. If it doesn't earn its place, it doesn't make the cut.",
   },
   {
     title: "Sample before you commit",
@@ -85,7 +85,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
             {[
-              { value: "12", label: "Curated brands" },
+              { value: "33", label: "Curated brands" },
               { value: "50+", label: "Countries shipped to" },
               { value: "2,400+", label: "Trade clients" },
               { value: "4.9★", label: "Average review" },
