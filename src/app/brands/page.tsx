@@ -386,6 +386,126 @@ const BRANDS = [
     commission: "10%",
     shopUrl: "https://www.hyggeandwest.com",
   },
+  {
+    name: "Ardmore Design",
+    origin: "South Africa",
+    founded: 1985,
+    specialty: "African Wildlife & Botanical Art",
+    priceRange: "$$$",
+    imageUrl: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80",
+    description: "Born from the celebrated Ardmore ceramic studio in KwaZulu-Natal, these wallpapers translate hand-painted leopards, giraffes, proteas and baobabs into joyful, maximalist walls. Designs include Royal Giraffe, Protea Panthera and Baobab Botanica.",
+    tags: ["African art", "Wildlife", "Maximalist"],
+    featured: true,
+    hasAffiliate: false,
+    affiliateNetwork: "Direct — contact brand",
+    commission: "~10% (negotiate direct)",
+    shopUrl: "https://www.ardmore-design.com/collections/wallpaper-collection",
+  },
+  {
+    name: "Moooi",
+    origin: "Netherlands",
+    founded: 2001,
+    specialty: "Surreal Design-led Wallcovering",
+    priceRange: "$$$",
+    imageUrl: "https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=800&q=80",
+    description: "The Dutch design house co-founded by Marcel Wanders brings its imaginative Museum of Extinct Animals to the wall. Produced with Belgium's Arte on rich materials such as faux suede, sisal, wood veneer and gold foil.",
+    tags: ["Dutch design", "Extinct Animals", "Textured"],
+    featured: true,
+    hasAffiliate: false,
+    affiliateNetwork: "Trade only",
+    commission: "30–50% margin",
+    shopUrl: "https://www.moooi.com/us/collection?category=wallcovering",
+  },
+  {
+    name: "House of Hackney",
+    origin: "United Kingdom",
+    founded: 2011,
+    specialty: "Maximalist Nature-led Prints",
+    priceRange: "$$$",
+    imageUrl: "https://images.unsplash.com/photo-1616137466211-f939a420be84?w=800&q=80",
+    description: "The B Corp East London house known for opulent, moody florals and animal prints. Wallpapers are made on FSC-certified paper, and a share of every sale goes back to nature through its Nature Licensing Fee.",
+    tags: ["B Corp", "FSC-certified", "Maximalist"],
+    featured: true,
+    hasAffiliate: true,
+    affiliateNetwork: "Awin",
+    commission: "Up to 10%",
+    shopUrl: "https://www.houseofhackney.com",
+  },
+  {
+    name: "Fromental",
+    origin: "United Kingdom",
+    founded: 2005,
+    specialty: "Hand-painted & Embroidered Silk",
+    priceRange: "$$$",
+    imageUrl: "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?w=800&q=80",
+    description: "London studio founded by Tim Butcher and Lizzie Deshayes, creating hand-painted and hand-embroidered silk chinoiserie alongside gilded and printed papers. Seen in five-star hotels and couture collaborations.",
+    tags: ["Hand-painted", "Embroidered silk", "Bespoke"],
+    featured: false,
+    hasAffiliate: false,
+    affiliateNetwork: "Trade only",
+    commission: "30–50% margin",
+    shopUrl: "https://www.fromental.com",
+  },
+  {
+    name: "Gracie",
+    origin: "United States",
+    founded: 1898,
+    specialty: "Hand-painted Chinoiserie Panels",
+    priceRange: "$$$",
+    imageUrl: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80",
+    description: "A fifth-generation New York family firm and the American decorator's go-to for hand-painted scenic and chinoiserie panels, plus hand-made metal-leaf papers. Heirloom quality, made to order.",
+    tags: ["Hand-painted", "Family heritage", "Metal leaf"],
+    featured: false,
+    hasAffiliate: false,
+    affiliateNetwork: "Trade only",
+    commission: "30–50% margin",
+    shopUrl: "https://www.graciestudio.com",
+  },
+  {
+    name: "Phillip Jeffries",
+    origin: "United States",
+    founded: 1976,
+    specialty: "Natural & Textured Wallcovering",
+    priceRange: "$$$",
+    imageUrl: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+    description: "The designer's source for luxury grasscloth, started with just 10 grasscloths in a garage. Today: hundreds of hemps, raffias, silks, linens and gold-leaf papers, plus performance vinyls for high-traffic spaces.",
+    tags: ["Grasscloth", "Natural fibres", "Hospitality-grade"],
+    featured: false,
+    hasAffiliate: false,
+    affiliateNetwork: "Trade only",
+    commission: "30–50% margin",
+    shopUrl: "https://www.phillipjeffries.com",
+  },
+  {
+    name: "Londonart",
+    origin: "Italy",
+    founded: 2011,
+    specialty: "Made-to-measure Italian Art Wallpaper",
+    priceRange: "$$$",
+    imageUrl: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&q=80",
+    description: "Founded by Nicola Bottegal, this Italian house commissions artists, architects and designers to create tailor-made wallpapers — including wet-room collections — with showrooms in Milan, London and Dubai.",
+    tags: ["Italian design", "Made to measure", "Artist collaborations"],
+    featured: false,
+    hasAffiliate: false,
+    affiliateNetwork: "Trade only",
+    commission: "30–50% margin",
+    shopUrl: "https://www.londonart.it/en",
+  },
+  {
+    name: "MINDTHEGAP",
+    origin: "Romania",
+    founded: 2016,
+    specialty: "Maverick Maximalist Storytelling",
+    priceRange: "$$",
+    imageUrl: "https://images.unsplash.com/photo-1567016432779-094069958ea5?w=800&q=80",
+    description: "A Transylvanian studio blending folkloric motifs with stories from cultures around the world. Richly illustrated wallpapers and fabrics for layered, pattern-loving interiors, sold in more than 70 countries.",
+    tags: ["Maximalist", "Illustrative", "Paste-the-Wall"],
+    featured: false,
+    hasAffiliate: false,
+    affiliateNetwork: "Direct — contact brand",
+    commission: "~10% (negotiate direct)",
+    shopUrl: "https://mindtheg.com",
+  },
 ];
 
 const PRICE_LABELS: Record<string, string> = {
@@ -529,7 +649,7 @@ export default function BrandsPage() {
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <p className="text-xs text-stone-400 mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Our partners</p>
             <h1 className="text-4xl sm:text-5xl font-semibold text-stone-900 mb-4" style={{ fontFamily: "'EB Garamond', serif" }}>
-              25 world-class <em>brands</em>
+              {BRANDS.length} world-class <em>brands</em>
             </h1>
             <p className="text-stone-500 text-lg max-w-xl leading-relaxed mb-6" style={{ fontFamily: "Inter, sans-serif" }}>
               We partner only with studios we&apos;d hang in our own homes. Every brand is rigorously vetted for quality, sustainability, and design integrity.
@@ -542,7 +662,7 @@ export default function BrandsPage() {
               </div>
               <div className="flex items-center gap-2 text-sm" style={{ fontFamily: "Inter, sans-serif" }}>
                 <span className="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0" />
-                <span className="text-stone-600"><strong className="text-stone-900">{25 - affiliateCount} brands</strong> available via trade account (higher margin)</span>
+                <span className="text-stone-600"><strong className="text-stone-900">{BRANDS.length - affiliateCount} brands</strong> available via trade account (higher margin)</span>
               </div>
             </div>
           </motion.div>
@@ -586,7 +706,7 @@ export default function BrandsPage() {
           <p className="text-xs text-brand-gold mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Trade programme</p>
           <h2 className="text-3xl font-semibold text-white mb-4" style={{ fontFamily: "'EB Garamond', serif" }}>Are you a designer or architect?</h2>
           <p className="text-stone-400 text-sm mb-8 max-w-md mx-auto" style={{ fontFamily: "Inter, sans-serif" }}>
-            Unlock trade pricing across all 25 brands plus dedicated account support.
+            Unlock trade pricing across all {BRANDS.length} brands plus dedicated account support.
           </p>
           <a href="/trade" className="inline-flex items-center gap-2 px-6 py-3 rounded-none bg-brand-forest text-white text-sm font-semibold hover:opacity-80 transition-opacity cursor-pointer" style={{ fontFamily: "Inter, sans-serif" }}>
             Apply for trade access

@@ -9,7 +9,7 @@ import SearchOverlay from "@/app/components/SearchOverlay";
 
 const STATS = [
   { value: "35%", label: "Trade discount" },
-  { value: "25", label: "Curated brands" },
+  { value: "33", label: "Curated brands" },
   { value: "48h", label: "Approval time" },
   { value: "Net‑30", label: "Invoice terms" },
 ];
@@ -27,7 +27,7 @@ const BENEFITS = [
       </svg>
     ),
     title: "Up to 35% trade discount",
-    body: "Exclusive pricing applied automatically at checkout across all 25 brands and 2,400+ products from day one.",
+    body: "Exclusive pricing applied automatically at checkout across all 33 brands and 2,400+ products from day one.",
   },
   {
     icon: (
@@ -116,7 +116,7 @@ const RESOURCES = [
   {
     icon: "📄",
     title: "Brand catalogues",
-    desc: "Full PDF catalogues for all 25 brands — including colourways, roll dimensions, repeat sizes, and substrate options. Updated each season.",
+    desc: "Full PDF catalogues for all 33 brands — including colourways, roll dimensions, repeat sizes, and substrate options. Updated each season.",
     link: "Download catalogues",
   },
   {

@@ -6,7 +6,7 @@ export const ROOMS = {
     description:
       "The living room is where a home tells its story. A single statement wall — botanical, geometric, or dramatically dark — turns an everyday space into something worth lingering in. These are our editors' picks for the room that matters most.",
     metaDescription:
-      "Shop living room wallpaper from 17 world-class brands. Botanical murals, bold geometrics, dark feature walls — delivered worldwide from $74/roll.",
+      "Shop living room wallpaper from 33 world-class brands. Botanical murals, bold geometrics, dark feature walls — delivered worldwide from $74/roll.",
     productSlugs: [
       "verdant-canopy",
       "palmeral",
@@ -40,7 +40,7 @@ export const ROOMS = {
     description:
       "Bedrooms reward intimacy. A wallpaper behind the bed — botanical, floral, or chinoiserie — replaces the headboard and becomes the room's defining element. These are our picks for spaces that are personal, considered, and genuinely restful.",
     metaDescription:
-      "Shop bedroom wallpaper from 17 world-class brands. Vintage florals, soft botanicals, chinoiserie — the perfect feature wall behind your bed, delivered worldwide.",
+      "Shop bedroom wallpaper from 33 world-class brands. Vintage florals, soft botanicals, chinoiserie — the perfect feature wall behind your bed, delivered worldwide.",
     productSlugs: [
       "archive-rose",
       "peony-garden",
@@ -106,7 +106,7 @@ export const ROOMS = {
     description:
       "Dining rooms are made for drama. A dark botanical, a sweeping chinoiserie scene, or a rich floral behind the host's chair rewards sustained attention over a dinner in a way that plain paint simply cannot. These are our picks for the room that earns its boldness.",
     metaDescription:
-      "Shop dining room wallpaper — dark botanicals, chinoiserie, vintage florals for a dramatic feature wall. 17 world-class brands, delivered worldwide from $56/roll.",
+      "Shop dining room wallpaper — dark botanicals, chinoiserie, vintage florals for a dramatic feature wall. 33 world-class brands, delivered worldwide from $56/roll.",
     productSlugs: [
       "midnight-garden",
       "nocturne",
@@ -140,7 +140,7 @@ export const ROOMS = {
     description:
       "The bathroom is the one room where guests expect to be surprised. A peel-and-stick botanical, a coastal stripe, or a single arresting design on one wall transforms a functional space into something worth lingering in. Peel-and-stick papers are ideal — they install cleanly, hold well in low-humidity bathrooms, and remove without damage.",
     metaDescription:
-      "Shop bathroom wallpaper — peel & stick botanicals, coastal designs, bold statement walls. Moisture-friendly options from 17 brands, delivered worldwide.",
+      "Shop bathroom wallpaper — peel & stick botanicals, coastal designs, bold statement walls. Moisture-friendly options from 33 brands, delivered worldwide.",
     productSlugs: [
       "fern-frond",
       "lily-pad-pond",
@@ -172,7 +172,7 @@ export const ROOMS = {
     description:
       "The hallway sets the register for everything beyond it. A bold botanical, a sweeping mural, or a confident geometric on the long wall announces what kind of home this is before anyone has sat down. Because hallways are high-traffic, non-woven paste papers are the most practical choice — they're durable, scrubbable, and far more forgiving than paint.",
     metaDescription:
-      "Shop hallway wallpaper — bold botanicals, geometric feature walls, dark murals from 17 brands. The perfect first impression, delivered worldwide.",
+      "Shop hallway wallpaper — bold botanicals, geometric feature walls, dark murals from 33 brands. The perfect first impression, delivered worldwide.",
     productSlugs: [
       "woods-cole-son",
       "arctic-grove",

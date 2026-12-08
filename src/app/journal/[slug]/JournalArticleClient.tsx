@@ -1877,7 +1877,7 @@ const ARTICLES: Article[] = [
     readTime: "9 min read",
     imageUrl: IMAGES.multi,
     relatedSlugs: ["living-room-wallpaper-ideas", "feature-wall-ideas", "botanical-wallpaper-trend-2026"],
-    sections: [
+    body: [
       { type: "p", text: "There is a persistent myth that restraint is the highest virtue in interior design. That the most sophisticated rooms are the quietest ones — pale walls, neutral furniture, nothing that shouts. This is, to put it plainly, wrong. Some of the most beautiful, most considered, most genuinely memorable rooms in the history of decoration are also the boldest. And wallpaper — specifically the maximal end of wallpaper — is usually at the centre of them." },
       { type: "p", text: "What follows is not a guide to chaos. It is a guide to conviction. The difference between a maximalist room that works and one that overwhelms is almost always the same thing: the designer made a decision and followed it through. The 10 ideas below are all decisions worth making." },
       { type: "h2", text: "What makes wallpaper 'maximalist'?" },
