@@ -162,7 +162,7 @@ export default function PartnersPage() {
       {/* Partners grid */}
       <section className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Filter */}
-        <div className="flex items-center gap-3 mb-10">
+        <div className="flex flex-wrap items-center gap-3 mb-10">
           <span className="text-xs text-stone-400 uppercase tracking-widest" style={{ fontFamily: "Inter, sans-serif" }}>Filter by commission</span>
           {commissions.map(c => (
             <button key={c} onClick={() => setFilter(c)}

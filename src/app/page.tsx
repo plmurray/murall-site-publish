@@ -348,7 +348,7 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-10 mb-12">
           <div className="col-span-2 md:col-span-1">
-            <svg width="460" height="115" viewBox="0 0 800 160" xmlns="http://www.w3.org/2000/svg" aria-label="MURALL WALLPAPER" className="mb-3">
+            <svg viewBox="0 0 800 160" xmlns="http://www.w3.org/2000/svg" aria-label="MURALL WALLPAPER" className="mb-3 block h-auto w-full max-w-[300px]">
             <g transform="translate(48,30)">
               <ellipse cx="0" cy="28" rx="28" ry="11" transform="rotate(-22,0,28)" fill="#1E3A2F" stroke="#4A8A6A" strokeWidth="1"/>
               <ellipse cx="10" cy="52" rx="32" ry="12" transform="rotate(-8,10,52)" fill="#1E3A2F" stroke="#4A8A6A" strokeWidth="1"/>

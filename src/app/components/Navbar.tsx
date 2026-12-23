@@ -15,7 +15,7 @@ function MurallLogo({ scrolled, dark = false }: { scrolled?: boolean; dark?: boo
   const leafStroke = "#4A8A6A";
 
   return (
-    <svg width="600" height="150" viewBox="0 0 800 160" xmlns="http://www.w3.org/2000/svg" aria-label="MURALL WALLPAPER">
+    <svg viewBox="0 0 800 160" xmlns="http://www.w3.org/2000/svg" aria-label="MURALL WALLPAPER" className="block h-auto w-[220px] sm:w-[380px] xl:w-[280px]">
       {/* Left botanical leaf */}
       <g transform="translate(48,30)">
         <ellipse cx="0" cy="28" rx="28" ry="11" transform="rotate(-22,0,28)" fill={leafFill} stroke={leafStroke} strokeWidth="1"/>
@@ -313,7 +313,20 @@ export default function Navbar({ onSampleOpen = () => {}, lightMode = false }: {
 
   const { scrollY } = useScroll();
   const headerHeight = useTransform(scrollY, [0, 100], [160, 64]);
-  const logoScale   = useTransform(scrollY, [0, 100], [1, 0.42]);
+  // How far the logo shrinks on scroll depends on its starting width
+  // (220px on phones, 380px on tablets, 280px with the full desktop menu),
+  // so the scrolled logo stays readable at every size.
+  const minLogoScale = useRef(0.55);
+  useEffect(() => {
+    const phone = window.matchMedia("(max-width: 639px)");
+    const desktop = window.matchMedia("(min-width: 1280px)");
+    const update = () => { minLogoScale.current = phone.matches ? 0.7 : desktop.matches ? 0.75 : 0.55; };
+    update();
+    phone.addEventListener("change", update);
+    desktop.addEventListener("change", update);
+    return () => { phone.removeEventListener("change", update); desktop.removeEventListener("change", update); };
+  }, []);
+  const logoScale = useTransform(scrollY, (y) => 1 - (Math.min(Math.max(y, 0), 100) / 100) * (1 - minLogoScale.current));
 
   useMotionValueEvent(scrollY, "change", (y) => setScrolled(y > 20));
 
@@ -350,7 +363,7 @@ export default function Navbar({ onSampleOpen = () => {}, lightMode = false }: {
             </motion.a>
 
 
-            <nav className="hidden md:flex items-center gap-1" aria-label="Main navigation">
+            <nav className="hidden xl:flex items-center gap-1" aria-label="Main navigation">
               <div className="relative" onMouseEnter={() => setShopOpen(true)} onMouseLeave={() => setShopOpen(false)}>
                 <a href="/products" className={`px-4 py-2 text-sm font-medium rounded-none transition-colors duration-200 cursor-pointer ${isDark ? "text-stone-600 hover:text-stone-900 hover:bg-stone-50" : "text-white/80 hover:text-white hover:bg-white/10"}`}
                   aria-expanded={shopOpen} aria-haspopup="true" style={{ fontFamily: "Inter, sans-serif" }}>
@@ -368,14 +381,14 @@ export default function Navbar({ onSampleOpen = () => {}, lightMode = false }: {
             <div className="flex items-center gap-1">
               <CurrencySwitcher isDark={isDark} />
               <button onClick={() => setCalcOpen(true)}
-                className={`hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none text-xs font-medium transition-all duration-200 cursor-pointer mr-1 ${isDark ? "text-stone-600 hover:text-stone-900 hover:bg-stone-50" : "text-white/80 hover:text-white hover:bg-white/10"}`}
+                className={`hidden xl:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none text-xs font-medium transition-all duration-200 cursor-pointer mr-1 ${isDark ? "text-stone-600 hover:text-stone-900 hover:bg-stone-50" : "text-white/80 hover:text-white hover:bg-white/10"}`}
                 style={{ fontFamily: "Inter, sans-serif" }}
                 aria-label="Open rolls calculator">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="8" x2="16" y1="10" y2="10"/><line x1="8" x2="12" y1="14" y2="14"/></svg>
                 Rolls calc
               </button>
               <button onClick={onSampleOpen}
-                className={`hidden md:inline-flex items-center px-4 py-1.5 rounded-none text-xs font-medium border transition-all duration-200 cursor-pointer mr-2 ${isDark ? "border-stone-300 text-stone-700 hover:border-stone-900 hover:text-stone-900 bg-white/80" : "border-white/40 text-white/90 hover:border-white hover:text-white bg-white/10"} backdrop-blur-sm`}
+                className={`hidden xl:inline-flex items-center px-4 py-1.5 rounded-none text-xs font-medium border transition-all duration-200 cursor-pointer mr-2 ${isDark ? "border-stone-300 text-stone-700 hover:border-stone-900 hover:text-stone-900 bg-white/80" : "border-white/40 text-white/90 hover:border-white hover:text-white bg-white/10"} backdrop-blur-sm`}
                 style={{ fontFamily: "Inter, sans-serif" }}>
                 Request a Sample
               </button>
@@ -390,7 +403,7 @@ export default function Navbar({ onSampleOpen = () => {}, lightMode = false }: {
                 <CartIcon count={count} />
               </button>
               <button onClick={() => setMobileOpen(true)}
-                className={`md:hidden p-2 rounded-none transition-colors duration-200 cursor-pointer ${isDark ? "text-stone-600 hover:text-stone-900" : "text-white/80 hover:text-white"}`}
+                className={`xl:hidden p-2 rounded-none transition-colors duration-200 cursor-pointer ${isDark ? "text-stone-600 hover:text-stone-900" : "text-white/80 hover:text-white"}`}
                 aria-label="Open menu">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="18" y2="18" />
