@@ -15,7 +15,7 @@ const PRESS = [
 
 const STATS = [
   { value: "50+", label: "Countries shipped to" },
-  { value: "33", label: "Curated brands" },
+  { value: "34", label: "Curated brands" },
   { value: "2,400+", label: "Trade clients" },
   { value: "4.9★", label: "Average review" },
 ];
