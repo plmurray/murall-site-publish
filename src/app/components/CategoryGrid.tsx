@@ -54,14 +54,14 @@ const CATEGORIES: Category[] = [
     id: "vintage-floral",
     name: "Vintage Floral",
     productCount: 2,
-    imageUrl: "https://d8j0ntlcm91z4.cloudfront.net/user_3EjidxRvAQx3MA2C4ZfgGXwr8Gw/hf_20260607_160651_6f151b60-e9e1-486d-8d44-e5fcd2348cd7.png",
+    imageUrl: "https://d8j0ntlcm91z4.cloudfront.net/user_3EjidxRvAQx3MA2C4ZfgGXwr8Gw/hf_20261003_005812_93bed77f-ee91-4340-8c53-b3826c8ecfdf.png",
     installTypes: ["all", "paste-the-wall", "peel-and-stick"],
   },
   {
     id: "chinoiserie",
     name: "Chinoiserie",
     productCount: 2,
-    imageUrl: "https://d8j0ntlcm91z4.cloudfront.net/user_3EjidxRvAQx3MA2C4ZfgGXwr8Gw/hf_20260607_160940_6effa5f0-e7e9-4fa1-8778-5effbd43b966.png",
+    imageUrl: "https://d8j0ntlcm91z4.cloudfront.net/user_3EjidxRvAQx3MA2C4ZfgGXwr8Gw/hf_20261003_005811_0142503d-7c06-4407-83ee-a10cac027749.png",
     installTypes: ["all", "paste-the-wall"],
   },
 ];
